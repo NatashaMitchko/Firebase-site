@@ -20,10 +20,6 @@ function seeCodeOnGithub() {
     window.open("https://github.com/NatashaMitchko/Firebase-site/blob/master/public/christmas_game.js", '_blank').focus();
 }
 
-function natashasCookbook() {
-    window.open("http://cookbook.natashamitchko.com", '_blank').focus();
-}
-
 let ornament = "ornament";
 let bone = "bone";
 
