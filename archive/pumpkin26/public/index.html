@@ -1,0 +1,29 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+    <div class="flashlight-container">
+      <div class="content">
+        <div class="svg pumpkin"></div>
+      </div>
+    </div>
+  <script>
+    const container = document.querySelector('.flashlight-container');
+
+    container.addEventListener('mousemove', (e) => {
+      const rect = container.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+
+      container.style.setProperty('--Xpos', `${x}px`);
+      container.style.setProperty('--Ypos', `${y}px`);
+    });
+
+    
+  </script>
+</body>
+</html>
