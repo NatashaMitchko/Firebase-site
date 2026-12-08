@@ -11,13 +11,9 @@
 console.log(`
 Welcome to my website! What are you doing over here in the dev tools? You'd better not be cheating!
 
-But if you want to check out the code I wrote for this amazing christmas game run the following function in the console:
+But if you want to check out the code I wrote for this christmas game run the following function in the console:
 
 seeCodeOnGithub();
-
-or maybe you're looking for a recipe? Try:
-
-natashasCookbook();
 `);
 
 function seeCodeOnGithub() {
